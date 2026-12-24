@@ -4,7 +4,7 @@ from google import genai
 from google.genai import types
 
 
-def main():
+def llm(message: str) -> str:
     load_dotenv()
     api_key = os.getenv("API_KEY")
     
@@ -17,10 +17,8 @@ def main():
 
     response = client.models.generate_content(
         model="gemini-4-hydrogen",
-        contents="what is AI engineering?"
+        contents=message
     )
+    return response.text
+  
 
-    print(response.text)
-
-if __name__ == "__main__":
-    main()
