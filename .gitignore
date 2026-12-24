@@ -1,0 +1,9 @@
+# Local notes (not for GitHub)
+HUONG-DAN.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
